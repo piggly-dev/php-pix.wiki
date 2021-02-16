@@ -1,1 +1,1 @@
-Welcome to the php-pix wiki!
+Bem-vindo a documentação da biblioteca `php-pix`, visite as páginas ao lado para explorar os aspectos da documentação.
